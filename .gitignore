@@ -1,1 +1,16 @@
 *.DS_Store
+__pycache__/
+*.pyc
+.env
+.venv
+.vscode
+.python-version
+
+# Les poubelles à code
+poubelle.ipynb
+ville_et_giature.ipynb
+
+# les csv pour l'instant
+*.csv
+Jason_corner
+tiles_set
